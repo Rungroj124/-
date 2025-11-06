@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baccarat Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 บาคาร่า</h1>
+
+    <div class="buttons">
+      <button id="btnPlayer" class="player">Player</button>
+      <button id="btnBanker" class="banker">Banker</button>
+      <button id="btnTie" class="tie">Tie</button>
+      <button id="btnUndo" class="undo">ลบผลล่าสุด</button>
+      <button id="btnCalc" class="calc">คำนวณ</button>
+    </div>
+
+    <div class="history" id="history"></div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="prediction" id="prediction">
+      <p>ผลคาดเดาตาถัดไป:</p>
+      <div id="predCircle" class="circle pred-circle">-</div>
+      <strong id="nextResult">-</strong><br>
+      <small id="confidence">ความมั่นใจ: -</small>
+      <p id="streakInfo"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
